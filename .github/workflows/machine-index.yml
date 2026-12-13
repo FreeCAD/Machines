@@ -1,0 +1,52 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# SPDX-FileNotice: Part of the Machines addon.
+
+# Keeps index.json, the list FreeCAD's Machine Library reads, and the thumbnails/ of the
+# machines' models in step with the machines: a push that changes a machine rewrites them and
+# commits them; a pull request only checks that every .fcm is a machine definition.
+
+name: Machine index
+
+on:
+  push:
+    branches: [Latest, Stable]
+    paths:
+      - "Resources/Machines/**"
+      - "scripts/make_index.py"
+      - ".github/workflows/machine-index.yml"
+  pull_request:
+    paths:
+      - "Resources/Machines/**"
+      - "scripts/make_index.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: machine-index-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # the whole history, for the sha256 of each earlier version of a machine
+          fetch-depth: 0
+
+      # fails when a .fcm is not a machine definition; on a pull request the index.json
+      # written here is thrown away, the push after the merge writes it
+      - name: Write index.json
+        run: python3 scripts/make_index.py
+
+      - name: Commit index.json and the thumbnails
+        if: github.event_name != 'pull_request'
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update index.json"
+          git push
