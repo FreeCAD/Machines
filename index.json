@@ -1,0 +1,238 @@
+{
+ "format": 1,
+ "items": [
+  {
+   "id": "Community/Dah Lih/MCV_510",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Dah Lih/MCV_510.fcm",
+   "size": 6941,
+   "sha256": "29f99a1d106894fedc8a392f2f300c14c49d0f281a6e1ead303fb86039e7f0aa",
+   "history": [
+    {
+     "sha256": "603022294b29e3c471450c13a5bf72ef23c3256fbdff97c0b4a394c4bad543ae",
+     "commit": "8c87d6fc30d019437965c8f4169b8b685f30f357"
+    },
+    {
+     "sha256": "ebb60d6241b549a2b7e59ba95a3f88b9df2bf4bb0498822d1042900e05f3d38a",
+     "commit": "aa6044ff14d33299e9dc42a29d98610a9ea82fdd"
+    }
+   ],
+   "label": "Dah Lih MCV 510",
+   "maker": "Dah Lih",
+   "description": "Four axis with Fanuc controller",
+   "group": "Community/Dah Lih",
+   "units": "metric",
+   "axes": "XYZA",
+   "postprocessor": "fanuc",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_EstlCam",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_EstlCam.fcm",
+   "size": 4569,
+   "sha256": "2cb1a4cdad3e9e80d9930969622f886cc14084aaa68b5aa011d22bd42d878d15",
+   "history": [
+    {
+     "sha256": "0198cbe85a1f0f8af51fe80b5295d69664d05e809cf3fae3d14e8fc15a3d119d",
+     "commit": "e97f348c8ef572ff121151597c9bbb8781ad16af"
+    },
+    {
+     "sha256": "eb6afc1860837e6078b28cd692441ae9e013d4b3fd722c74a5a8c1771b5ccbbe",
+     "commit": "0ca6e7c915a1b8cb1e0cddc80602b9a047057eba"
+    },
+    {
+     "sha256": "491978e65a19e7c28d2efa9080336a4e6dddb69a987184e008b4c0a6a366bc18",
+     "commit": "b6cb192b1c5dee3b00ab7a07c1af2f21bcc9dac5"
+    }
+   ],
+   "label": "Generic_EstlCam",
+   "maker": "",
+   "description": "",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "estlcam",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_Grbl",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_Grbl.fcm",
+   "size": 5521,
+   "sha256": "f72caf4640043a14f9d057b50a6d931fc77e0c9e62ac00b9f79c5560ccd5704b",
+   "history": [
+    {
+     "sha256": "0198cbe85a1f0f8af51fe80b5295d69664d05e809cf3fae3d14e8fc15a3d119d",
+     "commit": "e97f348c8ef572ff121151597c9bbb8781ad16af"
+    },
+    {
+     "sha256": "4dd9e1a91effbb22334daec98669c1aa7155de86dc9ecfa00512c488c2cca899",
+     "commit": "0ca6e7c915a1b8cb1e0cddc80602b9a047057eba"
+    },
+    {
+     "sha256": "26d78dc30d3040cce40e2afc026c4d5649c0dc56d7904679f22bd4eb4cf7374a",
+     "commit": "6a7bfa51b102f4c729472208cc4cf902033a59af"
+    }
+   ],
+   "label": "Generic Grbl",
+   "maker": "",
+   "description": "3 axis mill using Grbl controller",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "generic",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_KineticNC_Plasma",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_KineticNC_Plasma.fcm",
+   "size": 5180,
+   "sha256": "b7c8f441e5cb71078b97312ea4e1dc29aed3801c5886fa1aad5ec606ae5a5100",
+   "history": [
+    {
+     "sha256": "f401fcf028dc906500f7f30e462cff0846f3e3c5642c1887a63ecedc932075ca",
+     "commit": "6a7bfa51b102f4c729472208cc4cf902033a59af"
+    },
+    {
+     "sha256": "4f7db2a237e93a05a0c216f028147e07a005f9ba84cfa854ce87abd4b3802b34",
+     "commit": "8921138df684651fb419e5a895873728126efb20"
+    }
+   ],
+   "label": "Generic KineticNC Plasma",
+   "maker": "",
+   "description": "Generic plasma table running the KineticNC / Beamicon2 control (cnc-step.com / Benezan Electronics). Travels match the 1000 x 600 x 300 mm envelope of the machines the deprecated KineticNCBeamicon2 post was written for; adjust them, the rapid rates and the pierce/cooling delays to match your table, torch and consumables before cutting.",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "generic_plasma",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_LinuxCNC",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_LinuxCNC.fcm",
+   "size": 5381,
+   "sha256": "6594ee0def4e5f8913733fd841ad5dc055aa31c93c49325a59f558c96449e701",
+   "history": [
+    {
+     "sha256": "0198cbe85a1f0f8af51fe80b5295d69664d05e809cf3fae3d14e8fc15a3d119d",
+     "commit": "e97f348c8ef572ff121151597c9bbb8781ad16af"
+    },
+    {
+     "sha256": "4dd9e1a91effbb22334daec98669c1aa7155de86dc9ecfa00512c488c2cca899",
+     "commit": "0ca6e7c915a1b8cb1e0cddc80602b9a047057eba"
+    },
+    {
+     "sha256": "a3690c21a1daad74c120259bbb207af1664673ed6ae32312e9ef323255b14037",
+     "commit": "6a7bfa51b102f4c729472208cc4cf902033a59af"
+    }
+   ],
+   "label": "Generic LinuxCNC",
+   "maker": "",
+   "description": "Basic LinuxCNC configuration",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "linuxcnc",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_Marlin",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_Marlin.fcm",
+   "size": 4983,
+   "sha256": "cf9f5760ed81f4997ed7761188cb9c6843f19d4987188aa183d15047da17adf0",
+   "history": [
+    {
+     "sha256": "b83ef510e5bd618e9ff6c1b382a1516e5f14f51943d2029c0b901fd0d15884b6",
+     "commit": "6d82460b7ffa876bff5473316f85deb20f6d35e7"
+    }
+   ],
+   "label": "Generic Marlin",
+   "maker": "",
+   "description": "Generic 3-axis CNC machine running Marlin 2.x firmware. Marlin uses G4 S for dwell in seconds (not G4 P). Drill cycles are translated to G0/G1 moves. Tool changes are disabled.",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "marlin",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_Smoothie",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_Smoothie.fcm",
+   "size": 4690,
+   "sha256": "c128080f82b91ed866373e0185e3ff7d916a58ed15303df7f8b98b0c1dda638d",
+   "history": [
+    {
+     "sha256": "0198cbe85a1f0f8af51fe80b5295d69664d05e809cf3fae3d14e8fc15a3d119d",
+     "commit": "e97f348c8ef572ff121151597c9bbb8781ad16af"
+    },
+    {
+     "sha256": "4dd9e1a91effbb22334daec98669c1aa7155de86dc9ecfa00512c488c2cca899",
+     "commit": "0ca6e7c915a1b8cb1e0cddc80602b9a047057eba"
+    },
+    {
+     "sha256": "d4543aa3cb65eb3a575ce416da44e81a536e901b53b2f616f115a733c771e3ea",
+     "commit": "6a7bfa51b102f4c729472208cc4cf902033a59af"
+    }
+   ],
+   "label": "Generic SmoothieBoard",
+   "maker": "Smoothieware",
+   "description": "3 axis CNC using SmoothieBoard controller",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "smoothie",
+   "files": []
+  },
+  {
+   "id": "Community/Generic/Generic_WireEDM",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/Generic/Generic_WireEDM.fcm",
+   "size": 5723,
+   "sha256": "36c033439f66d82ae749f8520a457571aa826054f1d692a06dbc6d196dbe6330",
+   "history": [
+    {
+     "sha256": "f401fcf028dc906500f7f30e462cff0846f3e3c5642c1887a63ecedc932075ca",
+     "commit": "6a7bfa51b102f4c729472208cc4cf902033a59af"
+    }
+   ],
+   "label": "Generic Wire EDM",
+   "maker": "",
+   "description": "Generic Wire EDM configuration. Z axis parameters are suppressed in output since wire EDM cuts in the XY plane only.",
+   "group": "Community/Generic",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "generic",
+   "files": []
+  },
+  {
+   "id": "Community/testmachines/New_Machine",
+   "kind": "machine",
+   "file": "Resources/Machines/Community/testmachines/New_Machine.fcm",
+   "size": 5867,
+   "sha256": "f72f2e9ac9f737a10eb7e9da3afbd5bb8208f07b09f6ea42144850bc713879da",
+   "history": [
+    {
+     "sha256": "0198cbe85a1f0f8af51fe80b5295d69664d05e809cf3fae3d14e8fc15a3d119d",
+     "commit": "e97f348c8ef572ff121151597c9bbb8781ad16af"
+    },
+    {
+     "sha256": "eb6afc1860837e6078b28cd692441ae9e013d4b3fd722c74a5a8c1771b5ccbbe",
+     "commit": "0ca6e7c915a1b8cb1e0cddc80602b9a047057eba"
+    }
+   ],
+   "label": "New Machine",
+   "maker": "",
+   "description": "Basic LinuxCNC configuration",
+   "group": "Community/testmachines",
+   "units": "metric",
+   "axes": "XYZ",
+   "postprocessor": "linuxcnc",
+   "files": []
+  }
+ ]
+}
