@@ -1,0 +1,173 @@
+{
+    "freecad_version": "26.3.0",
+    "machine": {
+        "axes": {
+            "X": {
+                "joint": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        1.0,
+                        0.0,
+                        0.0
+                    ]
+                ],
+                "limits": {
+                    "max": 32918.4,
+                    "min": 0.0
+                },
+                "max_velocity": 18288.0,
+                "parent": null,
+                "role": "table_linear",
+                "sequence": 0,
+                "type": "linear"
+            },
+            "Y": {
+                "joint": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0.0,
+                        1.0,
+                        0.0
+                    ]
+                ],
+                "limits": {
+                    "max": 4876.8,
+                    "min": 0
+                },
+                "max_velocity": 18288.0,
+                "parent": "X",
+                "role": "table_linear",
+                "sequence": 0,
+                "type": "linear"
+            },
+            "Z": {
+                "joint": [
+                    [
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ],
+                "limits": {
+                    "max": 660.4,
+                    "min": 0
+                },
+                "max_velocity": 15240.0,
+                "parent": null,
+                "role": "head_linear",
+                "sequence": 0,
+                "type": "linear"
+            }
+        },
+        "description": "generic opensbp, no rotary. Set your Axes Limts and Velocities",
+        "kinematics": {
+            "base_frame": {
+                "orientation_quaternion": [
+                    0,
+                    0,
+                    0,
+                    1.0
+                ],
+                "origin": [
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "dwo_supported": false,
+            "notes": "Assumes the builtin opensbp post-processor. Maximum size and speeds (cutting).",
+            "rotation_strategy": "none",
+            "tcp_supported": false
+        },
+        "manufacturer": "Shopbot",
+        "name": "Generic ShopBot mm",
+        "toolheads": [
+            {
+                "coolant_delay": 0.0,
+                "coolant_flood": false,
+                "coolant_mist": false,
+                "id": "toolhead1",
+                "max_power_kw": 1.62,
+                "max_rpm": 18000,
+                "min_rpm": 6000,
+                "name": "Toolhead 1",
+                "tool_change": "manual",
+                "toolhead_type": "rotary",
+                "toolhead_wait": 0.0
+            }
+        ],
+        "units": "metric"
+    },
+    "output": {
+        "comments": {
+            "enabled": true,
+            "include_blank_lines": true,
+            "include_operation_labels": true,
+            "output_bcnc_comments": false,
+            "symbol": "'"
+        },
+        "duplicates": {
+            "commands": true,
+            "parameters": true
+        },
+        "formatting": {
+            "command_space": " ",
+            "end_of_line_chars": "\n",
+            "line_increment": 10,
+            "line_number_prefix": "N",
+            "line_number_start": 100,
+            "line_numbers": false
+        },
+        "header": {
+            "include_date": true,
+            "include_description": true,
+            "include_document_name": true,
+            "include_fixture_list": false,
+            "include_machine_name": true,
+            "include_project_file": true,
+            "include_tool_list": true,
+            "include_units": true,
+            "output_header": true
+        },
+        "output_tool_length_offset": false,
+        "precision": {
+            "axis": 2,
+            "feed": 2,
+            "spindle": 1
+        },
+        "remote_post": false,
+        "units": "metric"
+    },
+    "postprocessor": {
+        "file_name": "opensbp",
+        "properties": {
+            "feed_precision": 2,
+            "twp_control_positions_rotaries": false
+        }
+    },
+    "processing": {
+        "assert_tool_prep": false,
+        "early_tool_prep": false,
+        "filter_inefficient_moves": true,
+        "split_arcs": false,
+        "tool_change": true,
+        "tool_change_format": "m6_t",
+        "translate_drill_cycles": true,
+        "translate_rapid_moves": false,
+        "xy_before_z_after_tool_change": false
+    },
+    "version": 1
+}
